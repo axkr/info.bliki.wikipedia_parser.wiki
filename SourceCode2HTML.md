@@ -1,6 +1,6 @@
 # Sourcecode to syntax highlighted HTML converter
 
-A syntax highlighter is available for the languages: `ABAP (SAP R/3), C#, Groovy, Java, JavaScript, PHP, Python, SQL XML(HTML)`.
+A syntax highlighter is available for the languages: `C#, Groovy, Java, JavaScript, PHP, Python, SQL XML(HTML)`.
 
 A conversion from Java to syntax highlighted HTML looks like this:
 
