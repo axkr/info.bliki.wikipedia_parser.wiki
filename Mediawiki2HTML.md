@@ -20,27 +20,22 @@ If you use https://www.eclipse.org/ make sure that your projects **text file enc
 
 ## Basic Usage
 The following Java code snippet:
-```
-#!java
-...
+
+```java
   import info.bliki.wiki.model.WikiModel;
-...
-
-
-...
+ 
   String htmlText = WikiModel.toHtml("This is a simple [[Hello World]] wiki tag");
-...
 ```
 
 returns the following HTML text string:
-```
-#!html
+
+```html
 <p>This is a simple <a href="/Hello_World" title="Hello World">Hello World</a> wiki tag</p>
 ```
 
 If you would like to write to a `java.io.Writer`, you can use the `toHtml()` method like this:
-```
-#!java
+
+```java
   java.io.StringWriter writer = new java.io.StringWriter();
 
   try {
@@ -62,8 +57,8 @@ Users of the API should derive a new wiki model class from `WikiModel.java` or `
 so that the conversion could be customized by overriding predefined class methods.
 
 A simple wiki text to HTML conversion looks like this:
-```
-#!java
+
+```java
 public static void main(String[] args)
 	{
 		WikiModel wikiModel =
@@ -75,8 +70,8 @@ public static void main(String[] args)
 ```
 
 and creates the following HTML snippet:
-```
-#!html
+
+```html
 <p>This is a simple <a href="https://www.mywiki.com/wiki/Hello_World" title="Hello World">Hello World</a> wiki tag</p>
 ```
 
@@ -86,8 +81,8 @@ in the https://meta.wikimedia.org/wiki/Help:Link article.
 The preferred way to use your own implemented `myWikiModel` is to create a `new MyWikiModel(...)` for every wiki text you would like to render.
 
 If you would like to reuse your own `myWikiModel` you should call the `setUp()` method before and the `tearDown()` method after finishing the rendering.
-```
-#!java
+
+```java
     try {
       myWikiModel.setUp();
 
@@ -105,8 +100,7 @@ method or reinitialize the protected attributes in `AbstractWikiModel`, `WikiMod
 You can for example overwrite the `WikiModel#parseInternalImageLink()` method to change the
 default rendering behaviour of the `[[Image:...]]` tag.
 
-```
-#!java
+```java
 public class WikiTestModel extends WikiModel {
   public WikiTestModel(String imageBaseURL, String linkBaseURL) {
     super(imageBaseURL, linkBaseURL);
@@ -121,8 +115,8 @@ public class WikiTestModel extends WikiModel {
 
 By default the rendering engine doesn't allow the style attribute to avoid cross-site scripting risks.
 You can define the style attribute as allowed in a static block of your WikiModel implementation.
-```
-#!java
+
+```java
   static {
     TagNode.addAllowedAttribute("style");
     ...
@@ -141,8 +135,7 @@ After the first run there's a new Derby database created in the directory `C:\te
 Every subsequent run of this code snippet will only download the
 [Tom Hanks][] wiki source. The associated templates and images are already cached in the Derby database and in the images directory.
 
-```
-#!java
+```java
 	public static void testWikipediaENAPI(String title) {
 		String[] listOfTitleStrings = {
 			title
@@ -198,8 +191,8 @@ Every subsequent run of this code snippet will only download the
 Wiki text might contain <IMG> tags if MediaWiki allows raw html for images. Also you might
 want to ignore some MW specific tags you can not convert properly e.g. <INPUTBOX>.
 Use your custom configuration and Configuration.addTokenTag() with HTMLTag/IgnoreTag handlers.
-```
-#!java
+
+```java
 import info.bliki.wiki.model.WikiModel;
 import info.bliki.wiki.model.Configuration;
 import info.bliki.wiki.tags.*;
