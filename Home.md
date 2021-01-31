@@ -66,8 +66,7 @@ Add the following to your `pom.xml`.
 ## Links
 
   * [Javadocs](https://www.javadoc.io/doc/info.bliki.wiki/bliki-core/3.1.0)
-  * Continuous Integration: [![Build Status](https://travis-ci.org/axkr/info.bliki.wikipedia_parser.svg?branch=master)](https://travis-ci.org/axkr/info.bliki.wikipedia_parser)
-  * Old [Google Code project page][]
+  * Continuous Integration: [![Build Status](https://travis-ci.org/axkr/info.bliki.wikipedia_parser.svg?branch=master)](https://travis-ci.org/axkr/info.bliki.wikipedia_parser) 
 
 ## Wikipages
 
@@ -79,6 +78,5 @@ Add the following to your `pom.xml`.
   * [Helper classes for the MediaWiki api.php](MediaWikiAPISupport)
   * [How to convert Mediawiki text to plain text](Mediawiki2PlainText)
 
-[Google Code project page]: https://code.google.com/p/gwtwiki/
 [Scribunto extension]: https://www.mediawiki.org/wiki/Extension:Scribunto
 [Snapshots]: https://oss.sonatype.org/content/repositories/snapshots/info/bliki/wiki/
