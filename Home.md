@@ -1,4 +1,8 @@
 
+[Join us in the projects discussions](https://github.com/axkr/info.bliki.wikipedia_parser/discussions)
+
+We encourage everyone to participate in this wiki. To edit it, you need to create an account (top right corner). Just fill in your name and password and that's it (no email confirmation, or other annoying things).
+
 > The Java Wikipedia API (Bliki engine)
 > is a parser library for converting
 > Wikipedia wikitext notation to HTML.
