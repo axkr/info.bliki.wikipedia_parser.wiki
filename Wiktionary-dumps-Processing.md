@@ -6,7 +6,7 @@ Moreover, even the dump data is provided.
 
 The page data in the dump is described in wiki text format.
 In addition, an inflection table is not described as a large wiki table, there is an only short template command.
-For example, `{{ru-conj|impf|1a+p|чита́ть}}` instead of a 19-by-3 table.
+For example, `{{ru-conj|impf|1a+p|чита́ть}}` instead of [a 19-by-3 table](https://en.wiktionary.org/wiki/%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C#Conjugation).
 
 Wiktionary uses a complex combination of wiki templates and Lua modules to generate wiki text (including HTML fragments).
 So many templates and modules have been created for each language and part of speech.
