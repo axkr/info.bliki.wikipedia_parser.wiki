@@ -79,6 +79,6 @@ Add the following to your `pom.xml`.
   * [How to convert Mediawiki text to plain text](Mediawiki2PlainText)
 
   * user stories:
-  ** [Wiktionary dumps Processing](Wiktionary dumps Processing)
+    * [Wiktionary dumps Processing](Wiktionary dumps Processing)
 [Scribunto extension]: https://www.mediawiki.org/wiki/Extension:Scribunto
 [Snapshots]: https://oss.sonatype.org/content/repositories/snapshots/info/bliki/wiki/
